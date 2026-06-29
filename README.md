@@ -17,6 +17,7 @@
 - **📂 Modular Architecture**: Cleanly separates core logic (`src/`) from instance data (`instance/`), making extensions easy.
 
 ## 📁 Project Structure
+```
 EpisodcAgent/
 ├── src/ # Core source code
 │ ├── agent.py # Main agent logic
@@ -26,6 +27,7 @@ EpisodcAgent/
 ├── .env # Environment variables (API keys, paths, etc.)
 ├── .gitignore # Ignored files for version control
 └── README.md # Project documentation
+```
 
 *(Note: Adjust the filenames inside `src/` if they differ in your actual codebase.)*
 
